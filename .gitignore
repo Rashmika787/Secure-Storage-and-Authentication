@@ -1,0 +1,10 @@
+*.mp4
+*.docx
+db.sqlite3
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+.idea/
+media/evidence_files/
